@@ -54,7 +54,7 @@ latest_posts:
   }
 </style>
 
-Hello there! I'm Lalitha, an undergraduate mechanical engineering student at The Cooper Union. My work focuses on robotics, dynamic modeling, and mechatronics. Some classes I have enjoyed are: Fluid Mechanics and Flow Systems, Computer Aided Engineering, Feedback and Control Systems.
+Hello there! I'm a junior mechanical engineering student at The Cooper Union. My work focuses on robotics, dynamic modeling, and mechatronics. Some classes I have enjoyed are: Fluid Mechanics and Flow Systems, Computer Aided Engineering, Feedback and Control Systems.
 
 During the summer, I worked at NYU Tandon in the Machines in Motion Laboratory as a research intern. Here I engineered a 9 DoF data collection glove, drawing on a Pollen Robotics chassis and integrating it with entirely custom electronics. With the glove I collected data from simple tasks such as placing a ball inside a basket and cleaning a whiteboard. This data is now used to train AI policies. Read more [here](/projects/).
 
