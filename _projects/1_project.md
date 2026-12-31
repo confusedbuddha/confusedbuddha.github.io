@@ -48,10 +48,10 @@ Once the data was streaming into the Raspberry Pi, I needed to verify whether th
 
 ### 5. Verification & Visualization
 Using the glove, I executed and recorded telemetry for simple manipulation tasks, such as placing a ball inside a basket and cleaning a whiteboard. 
-* **Pose Estimation:** Extracted directly from the T265 onboard processing[cite: 9].
-* **Visualization:** The synchronized pose coordinates and encoder data were graphed and visualized using ReRun[cite: 9].
+* **Visualization:** The synchronized pose coordinates and encoder data were graphed and visualized using ReRun.
 * **Simulation:** The data was verified inside MuJoCo physics environments before being processed into Parquet shards to train AI policies via PyTorch LeRobot[cite: 9].
 
 ### 5. Engineering Challenges
+So far we have understood the sensor pipeline, seen how it is all synchronised with the recordings and seen a live sanity check, however we are still not sure if recorded data is clean.
 * **Design Pivot:** I initially designed a highly form-fitted gripper, but pivoted to the current design due to the difficulty of cleanly embedding the encoders[cite: 9]. 
 * **Hardware Compatibility:** The system required troubleshooting communication pipelines, as the Raspberry Pi was fundamentally incompatible with the T265 initially, and a lack of available USB ports caused hardware conflicts[cite: 9].
