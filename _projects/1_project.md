@@ -14,6 +14,9 @@ related_publications: true
     background-color: #d7bfdc !important;
     font-family: "Lora", serif !important;
   }
+  body, h1, h2, h3, h4, p, li, .post-description, .caption {
+    color: #1c1c1d !important;
+  }
 </style>
 During my research internship at the Machines in Motion Laboratory, I engineered a 9 Degrees of Freedom (DoF) data collection glove to facilitate imitation learning. 
 
