@@ -26,9 +26,18 @@ A requirement for training an accurate policy is synchronizing data, as the T265
 ### 3.   Calibration and Real Time Verification
 Once the data was streaming into the Raspberry Pi, I needed to verify whether this data was correct in real time- numbers in my terminal do not tell me whether the sensors on the glove are actually working or not. I made a digital twin in MuJoCo that uses real time data from the sensors to display the glove's movements. 
 *This sanity check was needed to see if there was jittery tracking, mis-calibrated encoder offsets, or a flipped axis, all of which would have hindered the accuracy of the collected data. 
-<div class="row mt-3 justify-content-center">
-    <div class="col-sm-6 mt-3 mt-md-0 text-center">
-        {% include video.liquid path="https://www.youtube.com/embed/S5Cph4bKyYo" class="img-fluid rounded z-depth-1" width="315" height="560" %}
+<div class="row mt-3">
+    <div class="col-sm-12 mt-3 mt-md-0">
+        <iframe
+            width="100%"
+            height="500"
+            src="https://www.youtube.com/embed/S5Cph4bKyYo"
+            title="MuJoCo Digital Twin"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            class="rounded z-depth-1">
+        </iframe>
     </div>
 </div>
 <div class="caption">
