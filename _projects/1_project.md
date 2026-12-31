@@ -29,7 +29,6 @@ During my research internship at the [Machines in Motion Laboratory](https://www
 <div class="col-sm-8 mt-3 mt-md-0">
 {% include figure.liquid loading="eager" path="assets/img/glove_full.jpeg" title="9 DoF Data Glove" class="img-fluid rounded z-depth-1" %}
 </div>
-</div>
 <div class="caption">
 The assembled 9 DoF data collection glove with custom electronics and sensors.
 </div>
