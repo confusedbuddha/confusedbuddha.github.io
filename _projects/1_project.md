@@ -24,8 +24,10 @@ A requirement for training an accurate policy is synchronizing data, as the T265
 * To solve this, the Raspberry Pi assumes all sensor readings within a single loop iteration occur simultaneously and stamps them with a single exact timestamp.
   
 ### 3.   Calibration and Real Time Verification
-Once the data was streaming into the Raspberry Pi, I needed to verify whether this data was correct in real time- numbers in my terminal do not tell me whether the sensors on the glove are actually working or not. I made a digital twin in MuJoCo that uses real time data from the sensors to display the glove's movements. 
-**This sanity check was needed to see if there was jittery tracking, mis-calibrated encoder offsets, or a flipped axis, all of which would have hindered the accuracy of the collected data. 
+Once the data was streaming into the Raspberry Pi, I needed to verify whether this data was correct in real time- numbers in my terminal do not tell me whether the sensors on the glove are actually working or not. I made a digital twin in MuJoCo that uses real time data from the sensors to display the glove's movements.
+
+- This sanity check was needed to see if there was jittery tracking, mis-calibrated encoder offsets, or a flipped axis, all of which would have hindered the accuracy of the collected data.
+
 <div class="row mt-3">
     <div class="col-sm-12 mt-3 mt-md-0 d-flex justify-content-center">
         <iframe
