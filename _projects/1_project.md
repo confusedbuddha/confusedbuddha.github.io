@@ -1,5 +1,4 @@
 ---
----
 layout: page
 title: 9 DoF Data Glove
 description: 'Built off <a href="https://github.com/pollen-robotics/grabette-poc" target="_blank">Pollen Robotics</a> design, however with different electronic hardware'
