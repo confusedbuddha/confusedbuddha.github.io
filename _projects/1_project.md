@@ -47,11 +47,46 @@ Once the data was streaming into the Raspberry Pi, I needed to verify whether th
 </div>
 
 ### 5. Verification & Visualization
-Using the glove, I executed and recorded telemetry for simple manipulation tasks, such as placing a ball inside a basket and cleaning a whiteboard. 
-* **Visualization:** The synchronized pose coordinates and encoder data were graphed and visualized using ReRun.
-* **Simulation:** The data was verified inside MuJoCo physics environments before being processed into Parquet shards to train AI policies via PyTorch LeRobot[cite: 9].
+Using the glove, I executed and recorded telemetry for simple manipulation tasks, such as placing a ball inside a basket and cleaning a whiteboard. However, before a policy can be trained, the recorded data must be filtered or "cleaned" to ensure that it is accurate. To ensure accuracy, I fed data from certain episodes (some of the episodes I just recorded for a really long time to stress test everything) into ReRun which showed me the whole 3d trajectory of the T265 pose and the encoder states. 
+
+In the videos below, I trace out a square shape. Notice how the X and Y coordinates change. 
+<div class="row mt-3">
+    <div class="col-sm-12 mt-3 mt-md-0 d-flex justify-content-center">
+        <iframe
+            width="640"
+            height="360"
+            src="https://www.youtube.com/embed/FJPMidxxlaM"
+            title="ReRun X axis"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            class="rounded z-depth-1">
+        </iframe>
+    </div>
+</div>
+<div class="caption">
+    Real-time visualization of synchronized wrist camera feed and X-axis pose data in Rerun.
+</div>
+<div class="row mt-3">
+    <div class="col-sm-12 mt-3 mt-md-0 d-flex justify-content-center">
+        <iframe
+            width="640"
+            height="360"
+            src="https://www.youtube.com/embed/IfC2it1Vwhs"
+            title="ReRun Y axis"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            class="rounded z-depth-1">
+        </iframe>
+    </div>
+</div>
+<div class="caption">
+    Real-time visualization of synchronized wrist camera feed and Y-axis pose data in Rerun.
+</div>
+
+
 
 ### 5. Engineering Challenges
-So far we have understood the sensor pipeline, seen how it is all synchronised with the recordings and seen a live sanity check, however we are still not sure if recorded data is clean.
-* **Design Pivot:** I initially designed a highly form-fitted gripper, but pivoted to the current design due to the difficulty of cleanly embedding the encoders[cite: 9]. 
-* **Hardware Compatibility:** The system required troubleshooting communication pipelines, as the Raspberry Pi was fundamentally incompatible with the T265 initially, and a lack of available USB ports caused hardware conflicts[cite: 9].
+* **Design Pivot:** I initially designed a highly form-fitted gripper, but pivoted to the current design due to the difficulty of cleanly embedding the encoders. 
+* **Hardware Compatibility:** The system required troubleshooting communication pipelines, as the Raspberry Pi was fundamentally incompatible with the T265 initially, and a lack of available USB ports caused hardware conflicts.
