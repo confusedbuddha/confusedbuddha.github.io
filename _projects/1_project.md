@@ -1,16 +1,26 @@
 ---
+---
 layout: page
-title: 9 DoF Data Glove 
-description: Built off Pollen Robotics design, however with different electronic hardware
+title: 9 DoF Data Glove
+description: 'Built off <a href="https://github.com/pollen-robotics/grabette-poc" target="_blank">Pollen Robotics</a> design, however with different electronic hardware'
 img: assets/img/glove_full.jpeg
 importance: 1
 category: work
 related_publications: true
 ---
+
+<style>
+   @import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+  body {
+    background-color: #d7bfdc !important;
+  }
+</style>
+---
+---
 During my research internship at the Machines in Motion Laboratory, I engineered a 9 Degrees of Freedom (DoF) data collection glove to facilitate imitation learning. 
 
 ### 1. Concept: Universal Manipulation Interface (UMI)
-Training robotic policies via teleoperation is often slow and expensive[cite: 9]. To solve this, I helped develop a system that uses a human hand as a stand-in for a robot's end-effector[cite: 9]. The device records the gripper state, visual context, and trajectory of a robotic end-effector without requiring actual motors or actuators[cite: 9].
+Training robotic policies via teleoperation is often slow and expensive[cite: 9]. To solve this, I helped develop a system that uses a human hand as a stand-in for a robot's end-effector. The device records the gripper state, visual context, and trajectory of a robotic end-effector without requiring actual motors or actuators.
 
 ### 2. Hardware Architecture
 While the physical chassis was adopted from Pollen Robotics , I integrated entirely different  electronics to capture  accurate telemetry in a tight timeline. [cite: 9]:
@@ -88,5 +98,22 @@ In the videos below, I trace out a square shape. Notice how the X and Y coordina
 
 
 ### 5. Engineering Challenges
-* **Design Pivot:** I initially designed a highly form-fitted gripper, but pivoted to the current design due to the difficulty of cleanly embedding the encoders. 
+* **Design Pivot:** I initially designed a form-fitted gripper, but pivoted to the current design due to the difficulty of cleanly embedding the encoders. 
 * **Hardware Compatibility:** The system required troubleshooting communication pipelines, as the Raspberry Pi was fundamentally incompatible with the T265 initially, and a lack of available USB ports caused hardware conflicts.
+  <div class="row mt-3">
+    <div class="col-sm-12 mt-3 mt-md-0 d-flex justify-content-center">
+        <iframe
+            width="315"
+            height="560"
+            src="https://www.youtube.com/embed/0Qs-Ijga0do"
+            title="Old gripper design"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            class="rounded z-depth-1">
+        </iframe>
+    </div>
+</div>
+<div class="caption">
+    Initial form-fitted 3D-printed gripper prototype before pivoting to the final chassis design.
+</div>
