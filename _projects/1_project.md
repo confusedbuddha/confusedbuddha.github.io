@@ -14,7 +14,7 @@ related_publications: true
     background-color: #d7bfdc !important;
     font-family: "Lora", serif !important;
   }
-  body, h1, h2, h3, h4, p, li, .post-description, .caption {
+  body, h1, h2, h3, h4, p, li, strong, b, .post-description, .caption {
     color: #1c1c1d !important;
   }
 </style>
