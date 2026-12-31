@@ -38,7 +38,7 @@ The assembled 9 DoF data collection glove with custom electronics and sensors.
 Training robotic policies via teleoperation is often slow and expensive. To solve this, I helped develop a system that uses a human hand as a stand-in for a robot's end-effector. The device records the gripper state, visual context, and trajectory of a robotic end-effector without requiring actual motors or actuators.
 
 ### 2. Hardware Architecture
-While the physical chassis was adopted from Pollen Robotics , I integrated entirely different  electronics to capture  accurate telemetry in a tight timeline. 
+While the physical chassis was adapted from [Pollen Robotics](https://github.com/pollen-robotics/grabette-poc), I integrated custom electronics... 
 * **Intel RealSense T265:** Combines two fisheye cameras with a built-in IMU to provide real-time 6 DoF pose estimation (X, Y, Z, roll, pitch, yaw). 
 * **RGB Camera:** Captures the visual scene so the robotic policy can learn the visual context of when and where to act.
 * **AS5600 Magnetic Position Sensors:** Record angle data using a small magnet positioned below each encoder.
