@@ -19,16 +19,23 @@ related_publications: true
   }
 </style>
 During my research internship at the Machines in Motion Laboratory, I engineered a 9 Degrees of Freedom (DoF) data collection glove to facilitate imitation learning. 
-
+<div class="row mt-3 justify-content-center">
+    <div class="col-sm-8 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/glove_full.jpeg" title="9 DoF Data Glove" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    The final, fully assembled 9 DoF data collection glove.
+</div>
 ### 1. Concept: Universal Manipulation Interface (UMI)
-Training robotic policies via teleoperation is often slow and expensive[cite: 9]. To solve this, I helped develop a system that uses a human hand as a stand-in for a robot's end-effector. The device records the gripper state, visual context, and trajectory of a robotic end-effector without requiring actual motors or actuators.
+Training robotic policies via teleoperation is often slow and expensive. To solve this, I helped develop a system that uses a human hand as a stand-in for a robot's end-effector. The device records the gripper state, visual context, and trajectory of a robotic end-effector without requiring actual motors or actuators.
 
 ### 2. Hardware Architecture
-While the physical chassis was adopted from Pollen Robotics , I integrated entirely different  electronics to capture  accurate telemetry in a tight timeline. [cite: 9]:
-* **Intel RealSense T265:** Combines two fisheye cameras with a built-in IMU to provide real-time 6 DoF pose estimation (X, Y, Z, roll, pitch, yaw)[cite: 9]. 
-* **RGB Camera:** Captures the visual scene so the robotic policy can learn the visual context of when and where to act[cite: 9].
-* **AS5600 Magnetic Position Sensors:** Record angle data using a small magnet positioned below each encoder[cite: 9].
-* **Processing Units:** An Arduino Teensy reads the AS5600 data and passes it to a Raspberry Pi[cite: 9]. The Pi acts as the central brain to route the incoming camera and encoder data[cite: 9].
+While the physical chassis was adopted from Pollen Robotics , I integrated entirely different  electronics to capture  accurate telemetry in a tight timeline. 
+* **Intel RealSense T265:** Combines two fisheye cameras with a built-in IMU to provide real-time 6 DoF pose estimation (X, Y, Z, roll, pitch, yaw). 
+* **RGB Camera:** Captures the visual scene so the robotic policy can learn the visual context of when and where to act.
+* **AS5600 Magnetic Position Sensors:** Record angle data using a small magnet positioned below each encoder.
+* **Processing Units:** An Arduino Teensy reads the AS5600 data and passes it to a Raspberry Pi. The Pi acts as the central brain to route the incoming camera and encoder data[.
 
 ### 3. Data Synchronization Pipeline
 A requirement for training an accurate policy is synchronizing data, as the T265, RGB camera, and AS5600 sensors all sample at different rates. 
