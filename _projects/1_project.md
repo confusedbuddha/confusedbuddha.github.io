@@ -10,9 +10,10 @@ related_publications: true
 ---
 
 <style>
-   @import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+  @import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
   body {
     background-color: #d7bfdc !important;
+    font-family: "Lora", serif !important;
   }
 </style>
 ---
