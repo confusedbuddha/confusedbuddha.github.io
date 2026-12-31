@@ -1,7 +1,7 @@
 ---
 layout: page
 title: 9 DoF Data Glove 
-description: Built off Pollen Robotics design, however with different electronic hardware. 
+description: Built off Pollen Robotics design, however with different electronic hardware
 img: assets/img/glove_full.jpeg
 importance: 1
 category: work
@@ -13,17 +13,29 @@ During my research internship at the Machines in Motion Laboratory, I engineered
 Training robotic policies via teleoperation is often slow and expensive[cite: 9]. To solve this, I helped develop a system that uses a human hand as a stand-in for a robot's end-effector[cite: 9]. The device records the gripper state, visual context, and trajectory of a robotic end-effector without requiring actual motors or actuators[cite: 9].
 
 ### 2. Hardware Architecture
-While the physical chassis was adopted from Pollen Robotics (using a PLA body and TPU grips), I integrated entirely custom electronics to capture high-fidelity telemetry[cite: 9]:
+While the physical chassis was adopted from Pollen Robotics , I integrated entirely different  electronics to capture  accurate telemetry in a tight timeline. [cite: 9]:
 * **Intel RealSense T265:** Combines two fisheye cameras with a built-in IMU to provide real-time 6 DoF pose estimation (X, Y, Z, roll, pitch, yaw)[cite: 9]. 
 * **RGB Camera:** Captures the visual scene so the robotic policy can learn the visual context of when and where to act[cite: 9].
 * **AS5600 Magnetic Position Sensors:** Record angle data using a small magnet positioned below each encoder[cite: 9].
 * **Processing Units:** An Arduino Teensy reads the AS5600 data and passes it to a Raspberry Pi[cite: 9]. The Pi acts as the central brain to route the incoming camera and encoder data[cite: 9].
 
 ### 3. Data Synchronization Pipeline
-A critical requirement for training an accurate policy is synchronizing data, as the T265, RGB camera, and AS5600 sensors all sample at different rates[cite: 9]. 
-* To solve this, the Raspberry Pi assumes all sensor readings within a single loop iteration occur simultaneously and stamps them with a single exact timestamp[cite: 9]. 
+A requirement for training an accurate policy is synchronizing data, as the T265, RGB camera, and AS5600 sensors all sample at different rates. 
+* To solve this, the Raspberry Pi assumes all sensor readings within a single loop iteration occur simultaneously and stamps them with a single exact timestamp.
+  
+### 3.   Calibration and Real Time Verification
+Once the data was streaming into the Raspberry Pi, I needed to verify whether this data was correct in real time- numbers in my terminal do not tell me whether the sensors on the glove are actually working or not. I made a digital twin in MuJoCo that uses real time data from the sensors to display the glove's movements. 
+*This sanity check was needed to see if there was jittery tracking, mis-calibrated encoder offsets, or a flipped axis, all of which would have hindered the accuracy of the collected data. 
+<div class="row mt-3 justify-content-center">
+    <div class="col-sm-6 mt-3 mt-md-0 text-center">
+        {% include video.liquid path="https://www.youtube.com/embed/S5Cph4bKyYo" class="img-fluid rounded z-depth-1" width="315" height="560" %}
+    </div>
+</div>
+<div class="caption">
+    Real-time MuJoCo digital twin mirroring the physical gripper's movements.
+</div>
 
-### 4. Verification & Visualization
+### 5. Verification & Visualization
 Using the glove, I executed and recorded telemetry for simple manipulation tasks, such as placing a ball inside a basket and cleaning a whiteboard. 
 * **Pose Estimation:** Extracted directly from the T265 onboard processing[cite: 9].
 * **Visualization:** The synchronized pose coordinates and encoder data were graphed and visualized using ReRun[cite: 9].
