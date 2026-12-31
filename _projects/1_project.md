@@ -1,8 +1,7 @@
 ---
----
 layout: page
 title: 9 DoF Data Glove
-description: 'Built off <a href="https://github.com/pollen-robotics/grabette-poc" target="_blank">Pollen Robotics</a> design, however with different electronic hardware'
+description: Built off Pollen Robotics design, however with different electronic hardware
 img: assets/img/glove_full.jpeg
 importance: 1
 category: work
@@ -16,8 +15,6 @@ related_publications: true
     font-family: "Lora", serif !important;
   }
 </style>
----
----
 During my research internship at the Machines in Motion Laboratory, I engineered a 9 Degrees of Freedom (DoF) data collection glove to facilitate imitation learning. 
 
 ### 1. Concept: Universal Manipulation Interface (UMI)
