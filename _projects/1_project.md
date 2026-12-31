@@ -1,7 +1,8 @@
 ---
+---
 layout: page
 title: 9 DoF Data Glove
-description: Built off Pollen Robotics design, however with different electronic hardware
+description: 'Built off <a href="https://github.com/pollen-robotics/grabette-poc" target="_blank">Pollen Robotics</a> design, however with different electronic hardware'
 img: assets/img/glove_full.jpeg
 importance: 1
 category: work
@@ -17,8 +18,13 @@ related_publications: true
   body, h1, h2, h3, h4, p, li, strong, b, .post-description, .caption {
     color: #1c1c1d !important;
   }
+  .post-header a, article a {
+    color: #3b1d5e !important;
+    text-decoration: underline;
+  }
 </style>
-During my research internship at the Machines in Motion Laboratory, I engineered a 9 Degrees of Freedom (DoF) data collection glove to facilitate imitation learning.
+
+During my research internship at the [Machines in Motion Laboratory](https://www.machinesinmotion.org/), I engineered a 9 Degrees of Freedom (DoF) data collection glove to facilitate imitation learning.
 
 <div class="row mt-3 justify-content-center">
 <div class="col-sm-8 mt-3 mt-md-0">
