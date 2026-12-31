@@ -18,13 +18,16 @@ related_publications: true
     color: #1c1c1d !important;
   }
 </style>
-During my research internship at the Machines in Motion Laboratory, I engineered a 9 Degrees of Freedom (DoF) data collection glove to facilitate imitation learning. 
+During my research internship at the Machines in Motion Laboratory, I engineered a 9 Degrees of Freedom (DoF) data collection glove to facilitate imitation learning.
+
 <div class="row mt-3 justify-content-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/glove_full.jpeg" title="9 DoF Data Glove" class="img-fluid rounded z-depth-1" %}
-    </div>
+<div class="col-sm-8 mt-3 mt-md-0">
+{% include figure.liquid loading="eager" path="assets/img/glove_full.jpeg" title="9 DoF Data Glove" class="img-fluid rounded z-depth-1" %}
+</div>
 </div>
 <div class="caption">
+The assembled 9 DoF data collection glove with custom electronics and sensors.
+</div>
     The final, fully assembled 9 DoF data collection glove.
 </div>
 ### 1. Concept: Universal Manipulation Interface (UMI)
