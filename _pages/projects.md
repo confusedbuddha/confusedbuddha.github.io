@@ -9,6 +9,14 @@ display_categories: [work, fun]
 horizontal: false
 ---
 
+<style>
+  .projects .card img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
 <!-- pages/projects.md -->
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
