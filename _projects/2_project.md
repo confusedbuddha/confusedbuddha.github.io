@@ -1,81 +1,82 @@
 ---
 layout: page
-title: project 2
-description: a project with a background image and giscus comments
-img: assets/img/3.jpg
+title: 9.25 MW Wind Turbine Tower Design & FEA
+description: Structural optimization and Ansys FEA of a 525 ft tapered steel wind turbine tower and bolted base flange
+img: assets/img/me408_windturbine_tower.png
 importance: 2
 category: work
-giscus_comments: true
+related_publications: false
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+  body {
+    background-color: #d7bfdc !important;
+    font-family: "Lora", serif !important;
+  }
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+  body, h1, h2, h3, h4, p, li, strong, b, th, td, .post-description, .caption {
+    color: #1c1c1d !important;
+  }
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
+  table, th, td {
+    border-color: #7a5c85 !important;
+  }
+
+  .post-header a, article a {
+    color: #3b1d5e !important;
+    text-decoration: underline;
+  }
+</style>
+
+Designed and optimized a 525-foot tapered tubular steel tower and bolted base flange for a 9.25 MW onshore wind turbine, balancing material and weight reduction against strict structural, buckling, and modal safety requirements. Using analytical hand calculations alongside Ansys FEA (shell modeling for the full tower and 3D solid modeling for the base plate), our team validated the structure under normal (70 mph) and extreme (135 mph) wind loads across a -10°F to 115°F operating temperature range.
+
+<div class="row mt-3 justify-content-center">
+<div class="col-sm-8 mt-3 mt-md-0">
+{% include figure.liquid loading="eager" path="assets/img/turbine_deflection.png" title="Extreme Weather Tower Deflection" class="img-fluid rounded z-depth-1" %}
+</div>
 </div>
 <div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
+Tower deflection contour under extreme wind loading (135 mph at -10°F), reaching a maximum tip deflection of 16.85 in.
 </div>
 
-You can also put regular text between your rows of images.
-Say you wanted to write a little bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+## Key Design & Analysis Highlights
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
+- **Structural Architecture:** Tapered AISI 4340 carbon steel shell (45 ft base OD to 30 ft top ID, 2.1 in wall thickness) split into six 87.5 ft transportable sections and reinforced with 20 full-height internal T-stiffeners to maximize rigidity without exceeding wall-thickness limits.
+- **Extreme Load Performance (135 mph, -10°F):** Achieved a maximum tip deflection of 16.85 in (within the 17.03 in limit), a minimum yield Factor of Safety (FoS) of 3.8 (req. ≥ 1.65), and a buckling FoS of 12.45 (req. ≥ 8.0).
+- **Modal & Failure Safety:** Verified a 0.53 Hz first natural frequency under a 2-blade failure scenario, safely clearing the 0.15–0.50 Hz (1P/2P) rotor operating range to prevent resonance during emergency shutdown.
+- **Base Flange & Thermal Management:** Engineered a 598 in OD, 29 in thick circular base plate anchored by 200 4-inch ASTM A354 Grade BD bolts (hardware FoS of 8.2 vs. ≥ 6.0 req.; base plate FoS of 1.7), incorporating 0.22 in radially slotted bolt holes to relieve thermal expansion stresses.
+
+## Design Requirements vs. Results
+
+| Metric | Requirement / Limit | Simulated Result | Status |
+| :--- | :--- | :--- | :---: |
+| **Max Tip Deflection (Normal, 70 mph)** | ≤ 12.60 in (L/500) | 5.12 in | Pass |
+| **Max Tip Deflection (Extreme, 135 mph)** | ≤ 17.03 in (L/370) | 16.85 in | Pass |
+| **Max Equivalent Stress (Normal)** | ≤ 41,212 psi | 25,290 psi | Pass |
+| **Max Equivalent Stress (Extreme)** | ≤ 41,212 psi | 32,692 psi | Pass |
+| **Tower Yield FoS (Normal / Extreme)** | ≥ 1.65 | 4.9 / 3.8 | Pass |
+| **Buckling FoS (Normal / Extreme)** | ≥ 8.0 | 17.61 / 12.45 | Pass |
+| **1st Natural Frequency (2-Blade Failure)** | Outside 0.30–0.50 Hz | 0.53 Hz | Pass |
+| **Thermal Height Change (-10°F / 115°F)** | ≤ 12.60 in | -2.55 in / +1.14 in | Pass |
+| **Base Plate Structural FoS** | ≥ 1.65 | 1.7 | Pass |
+| **Bolt / Weld Hardware FoS** | ≥ 6.0 | 8.2 *(hand calc)* | Pass |
+
+## Full Report
+
+The full report below covers the hand calculations, tower and flange models, and results for each load case.
+
+<div class="mt-3">
+<iframe
+  src="{{ 'assets/pdf/CAE_MIDTERM_REPORT_LR_AW_RH_PJ_AS.pdf' | relative_url }}"
+  width="100%"
+  height="800px"
+  style="border: none;"
+  class="rounded z-depth-1">
+</iframe>
 </div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
 
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
-
-{% raw %}
-
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
-
-{% endraw %}
+<p class="mt-2">
+  <a href="{{ '/assets/pdf/wind_turbine_report.pdf' | relative_url }}" target="_blank">Open full report in a new tab (PDF)</a>
+</p>
