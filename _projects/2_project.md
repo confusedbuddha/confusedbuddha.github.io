@@ -30,6 +30,9 @@ related_publications: false
   }
 </style>
 
+
+Designed and optimized a 525-foot tapered tubular steel tower and bolted base flange for a 9.25 MW onshore wind turbine, balancing material and weight reduction against strict structural, buckling, and modal safety requirements. Using analytical hand calculations alongside Ansys FEA (shell modeling for the full tower and 3D solid modeling for the base plate), our team validated the structure under normal (70 mph) and extreme (135 mph) wind loads across a -10°F to 115°F operating temperature range.
+
 <div class="row mt-3 justify-content-center">
 <div class="col-sm-8 mt-3 mt-md-0">
 {% include figure.liquid loading="eager" path="assets/img/me408_windturbine_tower.png" title="Wind Turbine Tower Thermal Deformation" class="img-fluid rounded z-depth-1" %}
@@ -37,17 +40,6 @@ related_publications: false
 </div>
 <div class="caption">
 Directional thermal deformation of the 525 ft wind turbine tower at 115°F (1.15 in max vertical expansion).
-</div>
-
-Designed and optimized a 525-foot tapered tubular steel tower and bolted base flange for a 9.25 MW onshore wind turbine, balancing material and weight reduction against strict structural, buckling, and modal safety requirements. Using analytical hand calculations alongside Ansys FEA (shell modeling for the full tower and 3D solid modeling for the base plate), our team validated the structure under normal (70 mph) and extreme (135 mph) wind loads across a -10°F to 115°F operating temperature range.
-
-<div class="row mt-3 justify-content-center">
-<div class="col-sm-8 mt-3 mt-md-0">
-{% include figure.liquid loading="eager" path="assets/img/turbine_deflection.png" title="Extreme Weather Tower Deflection" class="img-fluid rounded z-depth-1" %}
-</div>
-</div>
-<div class="caption">
-Tower deflection contour under extreme wind loading (135 mph at -10°F), reaching a maximum tip deflection of 16.85 in.
 </div>
 
 ## Key Design & Analysis Highlights
