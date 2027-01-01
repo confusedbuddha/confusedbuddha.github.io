@@ -10,6 +10,32 @@ horizontal: false
 ---
 
 <style>
+  @import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+
+  body {
+    background-color: #d7bfdc !important;
+    font-family: "Lora", serif !important;
+  }
+
+  body, h1, h2, h3, h4, p, .post-description, .category {
+    color: #1c1c1d !important;
+  }
+
+  .projects h2.category {
+    border-bottom-color: #7a5c85 !important;
+  }
+
+  .projects .card {
+    background-color: #f8f4fa !important;
+    border: 1px solid #bda2c4 !important;
+    height: 100%;
+  }
+
+  .projects .card .card-title,
+  .projects .card .card-text {
+    color: #1c1c1d !important;
+  }
+
   .projects .card img {
     height: 220px;
     width: 100%;
