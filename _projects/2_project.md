@@ -30,6 +30,15 @@ related_publications: false
   }
 </style>
 
+<div class="row mt-3 justify-content-center">
+<div class="col-sm-8 mt-3 mt-md-0">
+{% include figure.liquid loading="eager" path="assets/img/me408_windturbine_tower.png" title="Wind Turbine Tower Thermal Deformation" class="img-fluid rounded z-depth-1" %}
+</div>
+</div>
+<div class="caption">
+Directional thermal deformation of the 525 ft wind turbine tower at 115°F (1.15 in max vertical expansion).
+</div>
+
 Designed and optimized a 525-foot tapered tubular steel tower and bolted base flange for a 9.25 MW onshore wind turbine, balancing material and weight reduction against strict structural, buckling, and modal safety requirements. Using analytical hand calculations alongside Ansys FEA (shell modeling for the full tower and 3D solid modeling for the base plate), our team validated the structure under normal (70 mph) and extreme (135 mph) wind loads across a -10°F to 115°F operating temperature range.
 
 <div class="row mt-3 justify-content-center">
@@ -44,9 +53,9 @@ Tower deflection contour under extreme wind loading (135 mph at -10°F), reachin
 ## Key Design & Analysis Highlights
 
 - **Structural Architecture:** Tapered AISI 4340 carbon steel shell (45 ft base OD to 30 ft top ID, 2.1 in wall thickness) split into six 87.5 ft transportable sections and reinforced with 20 full-height internal T-stiffeners to maximize rigidity without exceeding wall-thickness limits.
-- **Extreme Load Performance (135 mph, -10°F):** Achieved a maximum tip deflection of 16.85 in (within the 17.03 in limit), a minimum yield Factor of Safety (FoS) of 3.8 (req. ≥ 1.65), and a buckling FoS of 12.45 (req. ≥ 8.0).
-- **Modal & Failure Safety:** Verified a 0.53 Hz first natural frequency under a 2-blade failure scenario, safely clearing the 0.15–0.50 Hz (1P/2P) rotor operating range to prevent resonance during emergency shutdown.
-- **Base Flange & Thermal Management:** Engineered a 598 in OD, 29 in thick circular base plate anchored by 200 4-inch ASTM A354 Grade BD bolts (hardware FoS of 8.2 vs. ≥ 6.0 req.; base plate FoS of 1.7), incorporating 0.22 in radially slotted bolt holes to relieve thermal expansion stresses.
+- **Extreme Load Performance (135 mph, -10°F):** Achieved a maximum tip deflection of 16.85 in, a minimum yield Factor of Safety (FoS) of 3.8 (req. ≥ 1.65), and a buckling FoS of 12.45.
+- **Modal & Failure Safety:** Verified a 0.53 Hz first natural frequency under a 2 blade failure scenario, safely clearing the 0.15–0.50 Hz (1P/2P) rotor operating range to prevent resonance during emergency shutdown. Note that the two blade failure scenario occurs when one of the blades falls off leaving two blades left and changing the vertical load on the tower. This introduces severe rotational imbalance and can trigger resonance and uncontrollable shaking before the turbine can be shut off. 
+- **Base Flange & Thermal Management:** Engineered a 598 in OD, 29 in thick circular base plate anchored by 200 4-inch ASTM A354 Grade BD bolts, incorporating 0.22 in radially slotted bolt holes to relieve thermal expansion stresses.
 
 ## Design Requirements vs. Results
 
