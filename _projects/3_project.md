@@ -43,10 +43,10 @@ End-of-cook (6.27 hr) cross-sectional temperature contour showing the core reach
 
 ## Key Design & Analysis Highlights
 
-- ** Skewers:** Designed two identical 0.375 in diameter skewers using a food-grade passivated 316 stainless steel sheath, nichrome heating wire, and MgO insulation. Only the central 8 in of each skewer is actively heated to target the dense core without burning the outer turkey layer.
+- **Skewers:** Designed two identical 0.375 in diameter skewers using a food-grade passivated 316 stainless steel sheath, nichrome heating wire, and MgO insulation. Only the central 8 in of each skewer is actively heated to target the dense core without burning the outer turkey layer.
 - **Optimized Cooking Schedule:** Operates in a 450°F oven (loosely tented in foil, ε = 0.09) with both skewers ON for 4.5 hours, then OFF for the remaining 1.77 hours—allowing stored internal heat to diffuse smoothly into the coldest regions without overheating the skewer walls.
 - **Analytical & Numerical Verification:** Built a 3 node spherical thermal RC circuit in Python (`scipy.integrate.solve_ivp`) to prove the single node lumped capacitance model breaks down due to internal conduction resistance, then resolved full 3D geometry in HyperMesh (438,133 Tet4 elements, 7 mm nominal) and Ansys with temperature-dependent ASHRAE food properties and a -405 W/m² evaporative cooling flux.
-- ** APDL Post Processing:** Wrote a `/POST1` APDL script to loop across all transient time steps, track each element's peak temperature, and compute volume and mass weighted cooked (≥165°F) and cumulative burned percentages.
+- **APDL Post Processing:** Wrote a `/POST1` APDL script to loop across all transient time steps, track each element's peak temperature, and compute volume and mass weighted cooked (≥165°F) and cumulative burned percentages.
 
 ## Baseline vs. Final Dual-Skewer Results (at 6.27 Hours)
 
@@ -65,15 +65,12 @@ End-of-cook (6.27 hr) cross-sectional temperature contour showing the core reach
 <div class="col-sm-6 mt-3 mt-md-0">
 {% include figure.liquid loading="eager" path="assets/img/turducken_mesh.png" title="Tetrahedral Mesh Cross-Section" class="img-fluid rounded z-depth-1" %}
 </div>
-<div class="caption">
-Left: Cross-sectional HyperMesh Tet4 mesh showing the turkey, ducken, stuffing layers, and skewer cavities. Right: Transient temperature history showing the 4.5 hr skewer shutoff and core crossing 165°F at 6.27 hr.
-</div>
 <div class="col-sm-6 mt-3 mt-md-0">
 {% include figure.liquid loading="eager" path="assets/img/turducken_burned.png" title="Burned Regions Above 300°F" class="img-fluid rounded z-depth-1" %}
 </div>
 </div>
 <div class="caption">
-Left: Zoomed-in 3D element view along the skewer cavity showing immediate thermal relaxation after the 4.5 hr shutoff. Right: Regions exceeding 300°F confined to the protruding wing tips and thin rear end (6.15% by volume).
+Left: Cross-sectional HyperMesh Tet4 mesh showing the turkey, ducken, stuffing layers, and skewer cavities. Right: Regions exceeding 300°F confined to the protruding wing tips and thin rear end (6.15% by volume).
 </div>
 
 ## Full Report
@@ -82,7 +79,7 @@ The full report below covers the thermal property derivations, Python RC circuit
 
 <div class="mt-3">
 <iframe
-  src="{{ '/assets/pdf/turducken_report.pdf' | relative_url }}"
+  src="{{ '/assets/pdf/EC_LR_KC_BI_NG_ME_408_FINAL_REPORT.pdf' | relative_url }}"
   width="100%"
   height="800px"
   style="border: none;"
@@ -91,5 +88,5 @@ The full report below covers the thermal property derivations, Python RC circuit
 </div>
 
 <p class="mt-2">
-  <a href="{{ 'assets/pdf/EC_LR_KC_BI_NG_ME_408_FINAL_REPORT.pdf' | relative_url }}" target="_blank">Open full report in a new tab (PDF)</a>
+  <a href="{{ '/assets/pdf/EC_LR_KC_BI_NG_ME_408_FINAL_REPORT.pdf' | relative_url }}" target="_blank">Open full report in a new tab (PDF)</a>
 </p>
